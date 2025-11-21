@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Teknoloji Günlüğü</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+      integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2"
+      crossorigin="anonymous"
+    />
+
+    <!-- Kendi CSS dosyamız -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <!-- BURASI ÖNEMLİ: body'yi full height + flex column yapıyoruz -->
+  <body class="d-flex flex-column min-vh-100">
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Teknoloji Günlüğü</a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-toggle="collapse"
+      data-target="#mainNavbar"
+      aria-controls="mainNavbar"
+      aria-expanded="false"
+      aria-label="Menüyü Aç"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="index.html">Ana Sayfa</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="hakkinda.html">Hakkında</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="iletisim.html">İletişim</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+    <!-- ANA İÇERİK: flex-fill ile mevcut yüksekliği dolduruyor -->
+    <main class="py-4 flex-fill">
+      <div class="container">
+        <!-- JUMBOTRON -->
+        <div class="jumbotron bg-light shadow-sm rounded p-5">
+          <h1 class="display-4 font-weight-bold">Teknolojinin Nabzı Burada Atıyor</h1>
+          <p class="lead mt-3">
+            Yazılım, yapay zeka, donanım ve internet dünyasından en güncel gelişmeleri takip edin.
+          </p>
+          <hr class="my-4" />
+          <p>
+            Teknoloji Günlüğü; geliştiricilerin, meraklıların ve üretmek isteyen herkesin buluşma noktasıdır.
+          </p>
+          <a class="btn btn-primary btn-lg" href="#" role="button">Güncel Yazılara Göz At</a>
+        </div>
+
+        <!-- BLOG KARTLARI -->
+        <h2 class="mb-4">Son Yazılar</h2>
+
+        <div class="row">
+          <!-- Kart 1 -->
+          <div class="col-md-4 mb-4 d-flex">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80"
+                class="card-img-top"
+                alt="Yapay Zeka"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Yapay Zeka ile Başlayanlar İçin Yol Haritası</h5>
+                <p class="card-text">
+                  Makine öğrenmesi, veri bilimi ve yapay zeka dünyasına yeni adım atanlar için
+                  temel kavramları ve öğrenme yollarını anlatıyoruz.
+                </p>
+                  <a href="#" class="btn btn-sm btn-outline-primary">Devamını Oku</a>
+
+              </div>
+              <div class="card-footer bg-white">
+                <small class="text-muted">Kategori: Yapay Zeka</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kart 2 -->
+          <div class="col-md-4 mb-4 d-flex">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80"
+                class="card-img-top"
+                alt="Frontend"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Frontend Dünyasında 2025 Trendleri</h5>
+                <p class="card-text">
+                  React, Vue, Svelte, tasarım sistemleri ve performans odaklı frontend geliştirme
+                  üzerine son trendleri özetliyoruz.
+                </p>
+                  <a href="#" class="btn btn-sm btn-outline-primary">Devamını Oku</a>
+
+              </div>
+              <div class="card-footer bg-white">
+                <small class="text-muted">Kategori: Frontend</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kart 3 -->
+          <div class="col-md-4 mb-4 d-flex">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+                class="card-img-top"
+                alt="Backend"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Backend Mimariler: Monolith mi Microservice mi?</h5>
+                <p class="card-text">
+                  Projeniz için hangi mimarinin daha uygun olduğunu, avantajları ve dezavantajlarıyla
+                  birlikte karşılaştırıyoruz.
+                </p>
+                  <a href="#" class="btn btn-sm btn-outline-primary">Devamını Oku</a>
+
+              </div>
+              <div class="card-footer bg-white">
+                <small class="text-muted">Kategori: Backend</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER: mt-auto ile kendini en alta itiyor -->
+    <footer class="bg-dark text-light py-3 mt-auto">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div>
+          <small>© 2025 Teknoloji Günlüğü • Tüm hakları saklıdır.</small>
+        </div>
+        <div>
+          <a href="#" class="footer-link">Gizlilik</a>
+          <span class="text-muted mx-1">•</span>
+          <a href="#" class="footer-link">Kullanım Koşulları</a>
+          <span class="text-muted mx-1">•</span>
+          <a href="#" class="footer-link">GitHub</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS (navbar'ın çalışması için gerekli) -->
+    <script
+      src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrE/ZpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

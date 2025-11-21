@@ -1,0 +1,58 @@
+/* Arka plan rengini açık gri yapalım */
+body {
+  background-color: #f8f9fa;
+}
+
+/* Genel paragraf rengi */
+main p {
+  color: #555;
+}
+
+/* Jumbotron görünümü */
+.jumbotron {
+  background-color: #ffffff !important;
+  border-left: 4px solid #007bff;
+}
+
+/* Blog başlığı */
+h2 {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Kart başlıkları */
+.card-title {
+  font-weight: 600;
+}
+
+/* Kart metinleri */
+.card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Kart resimleri */
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Footer linkleri */
+.footer-link {
+  color: #adb5bd;
+  font-size: 0.9rem;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+/* Kart hover efekti */
+.card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
